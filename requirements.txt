@@ -1,0 +1,7 @@
+numpy
+pandas
+yfinance
+pandas_datareader
+matplotlib
+scipy
+seaborn>=0.11.0
